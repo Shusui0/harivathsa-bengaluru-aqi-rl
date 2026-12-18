@@ -1,0 +1,49 @@
+{
+  "completed": {
+    "LogisticRegression": {
+      "val_macro_f1": 0.4939,
+      "elapsed_sec": 1.86,
+      "best_params": {
+        "C": 18.78736223420482,
+        "class_weight": "balanced"
+      },
+      "n_trials": 32
+    },
+    "DecisionTree": {
+      "val_macro_f1": 0.5072,
+      "elapsed_sec": 0.93,
+      "best_params": {
+        "max_depth": 5,
+        "min_samples_split": 5,
+        "min_samples_leaf": 4,
+        "class_weight": "balanced"
+      },
+      "n_trials": 40
+    },
+    "RandomForest": {
+      "val_macro_f1": 0.5594,
+      "elapsed_sec": 9.67,
+      "best_params": {
+        "n_estimators": 200,
+        "max_depth": 20,
+        "min_samples_leaf": 8,
+        "class_weight": "balanced"
+      },
+      "n_trials": 40
+    },
+    "LightGBM": {
+      "val_macro_f1": 0.5602,
+      "elapsed_sec": 26.7,
+      "best_params": {
+        "learning_rate": 0.10025167712995264,
+        "num_leaves": 17,
+        "max_depth": 11,
+        "min_child_samples": 7,
+        "subsample": 0.8442316660158496,
+        "colsample_bytree": 0.7452122170376794,
+        "class_weight": "balanced"
+      },
+      "n_trials": 31
+    }
+  }
+}

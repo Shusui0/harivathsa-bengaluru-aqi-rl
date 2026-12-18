@@ -1,0 +1,6 @@
+Model,Recall_Good (n=10),Recall_Satisfactory (n=235),Recall_Moderate (n=41),Recall_Poor (n=0),Recall_Very Poor (n=0)
+Baseline (Tomorrow=Today),0.6,0.9149,0.5854,,
+LogisticRegression,0.9,0.6298,0.7805,,
+DecisionTree,0.0,0.8043,0.8293,,
+RandomForest,0.8,0.783,0.7561,,
+LightGBM,0.7,0.8766,0.6341,,

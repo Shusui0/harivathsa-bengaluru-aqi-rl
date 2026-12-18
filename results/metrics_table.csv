@@ -1,0 +1,6 @@
+Model,Val_Macro_F1,Test_Accuracy,Test_Macro_F1_Present,Test_Macro_F1_All5,Test_Weighted_F1
+Baseline (Tomorrow=Today),0.4628,0.8566,0.71,0.426,0.8562
+LightGBM,0.5602,0.8357,0.6611,0.3967,0.8442
+RandomForest,0.5594,0.7797,0.6184,0.371,0.8066
+LogisticRegression,0.4939,0.6608,0.5381,0.3229,0.717
+DecisionTree,0.5072,0.7797,0.4778,0.2867,0.7869
