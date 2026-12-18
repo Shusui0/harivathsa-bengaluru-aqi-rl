@@ -1,0 +1,125 @@
+{
+  "data_info": {
+    "raw_bengaluru_rows": 2009,
+    "date_min": "2015-01-01",
+    "date_max": "2020-07-01",
+    "raw_missing_counts": {
+      "Date": 0,
+      "City": 0,
+      "PM2.5": 146,
+      "PM10": 360,
+      "NO": 6,
+      "NO2": 6,
+      "NOx": 4,
+      "NH3": 203,
+      "CO": 11,
+      "SO2": 6,
+      "O3": 144,
+      "Benzene": 266,
+      "Toluene": 93,
+      "Xylene": 2009,
+      "AQI": 99,
+      "AQI_Bucket": 99
+    },
+    "raw_bucket_counts": {
+      "Satisfactory": 1124,
+      "Moderate": 630,
+      "Good": 115,
+      "NaN": 99,
+      "Poor": 36,
+      "Very Poor": 5
+    },
+    "valid_supervised_rows": 1901,
+    "dropped_missing_label_rows": 108,
+    "num_features": 65
+  },
+  "split_dates": {
+    "train": [
+      "2015-03-21",
+      "2018-12-07",
+      1330
+    ],
+    "val": [
+      "2018-12-08",
+      "2019-09-18",
+      285
+    ],
+    "test": [
+      "2019-09-19",
+      "2020-06-30",
+      286
+    ]
+  },
+  "kmeans": {
+    "best_k": 3,
+    "silhouette_scores": {
+      "2": 0.1967,
+      "3": 0.2268,
+      "4": 0.1812,
+      "5": 0.19,
+      "6": 0.1779
+    },
+    "best_silhouette": 0.2268
+  },
+  "rl": {
+    "note": "Simulated 8x8 city pollution grid from A=(0,0) to B=(7,7).",
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "episodes": 700,
+    "q_learning": {
+      "mean_reward_last_100": 42.098,
+      "std_reward_last_100": 0.12,
+      "arrival_rate_last_100": 1.0,
+      "greedy_success_seeds": "5/5",
+      "greedy_path_steps": 14.0,
+      "greedy_path_pollution_exposure": 17.0
+    },
+    "sarsa": {
+      "mean_reward_last_100": 41.088,
+      "std_reward_last_100": 0.741,
+      "arrival_rate_last_100": 1.0,
+      "greedy_success_seeds": "5/5",
+      "greedy_path_steps": 14.0,
+      "greedy_path_pollution_exposure": 17.6
+    }
+  },
+  "total_runtime_seconds": 42.23,
+  "classification_report_best": {
+    "Good": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6,
+      "f1-score": 0.631578947368421,
+      "support": 10.0
+    },
+    "Satisfactory": {
+      "precision": 0.9110169491525424,
+      "recall": 0.9148936170212766,
+      "f1-score": 0.9129511677282378,
+      "support": 235.0
+    },
+    "Moderate": {
+      "precision": 0.5853658536585366,
+      "recall": 0.5853658536585366,
+      "f1-score": 0.5853658536585366,
+      "support": 41.0
+    },
+    "accuracy": 0.8566433566433567,
+    "macro avg": {
+      "precision": 0.7210164898259152,
+      "recall": 0.7000864902266044,
+      "f1-score": 0.7099653229183985,
+      "support": 286.0
+    },
+    "weighted avg": {
+      "precision": 0.8557889850262732,
+      "recall": 0.8566433566433567,
+      "f1-score": 0.8561514471672032,
+      "support": 286.0
+    }
+  }
+}

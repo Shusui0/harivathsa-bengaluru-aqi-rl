@@ -1,0 +1,27 @@
+{
+  "note": "Simulated 8x8 city pollution grid from A=(0,0) to B=(7,7).",
+  "seeds": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "episodes": 700,
+  "q_learning": {
+    "mean_reward_last_100": 42.098,
+    "std_reward_last_100": 0.12,
+    "arrival_rate_last_100": 1.0,
+    "greedy_success_seeds": "5/5",
+    "greedy_path_steps": 14.0,
+    "greedy_path_pollution_exposure": 17.0
+  },
+  "sarsa": {
+    "mean_reward_last_100": 41.088,
+    "std_reward_last_100": 0.741,
+    "arrival_rate_last_100": 1.0,
+    "greedy_success_seeds": "5/5",
+    "greedy_path_steps": 14.0,
+    "greedy_path_pollution_exposure": 17.6
+  }
+}
